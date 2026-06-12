@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ff889dc993a00310e611f457dd03d6ee" extends="task" label="Employee Onboarding " max_length="40" name="x_1135308_on_boa_0_employee_onboarding" text_index="true" type="collection">
+        <element label="Manager" max_length="32" name="manager" reference="sys_user" type="reference"/>
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element label="Departament" max_length="32" name="departament" reference="cmn_department" type="reference"/>
+    </element>
+</database>

@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[function($scope, spUtil) {
+  var c = this;
+	
+  $scope.currentFilter = '';
+  $scope.searchFilter = '';
+
+  $scope.setFilter = function(status) {
+    $scope.currentFilter = status;
+  };
+
+  $scope.deleteRequest = function(sysId) {
+    if (confirm("Are you sure you want to delete this onboarding request?")) {
+      c.server.get({
+        action: 'delete_record',
+        target_id: sysId
+      }).then(function(response) {
+        // Reîmprospătează datele de pe ecran
+        c.data.items = response.data.items;
+        spUtil.addInfoMessage("Request deleted successfully.");
+      });
+    }
+  };
+}]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.onboarding-dashboard {
+  border: none;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.bg-white { background-color: #ffffff; }
+.bg-light-gray { background-color: #f9fafb; }
+.text-dark { color: #1f2937; }
+.border-bottom { border-bottom: 1px solid #f3f4f6; }
+
+.search-input {
+  border-radius: 0 4px 4px 0;
+  box-shadow: none;
+  border-color: #e5e7eb;
+  &amp;:focus {
+    border-color: #3b82f6;
+    box-shadow: none;
+  }
+}
+
+.fixed-width-icon {
+  width: 16px;
+  text-align: center;
+}
+
+.onboarding-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  position: relative;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+  transition: all 0.25s ease-in-out;
+  
+  &amp;:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+    
+    .delete-btn { opacity: 1; }
+  }
+}
+
+.card-status-bar {
+  height: 4px;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  background: #9ca3af;
+}
+
+.status-pending { background: #f59e0b; }
+.status-active { background: #10b981; }
+
+.delete-btn {
+  opacity: 0.4;
+  transition: opacity 0.2s;
+  font-size: 16px;
+  &amp;:hover {
+    color: #ef4444 !important;
+    opacity: 1;
+  }
+}
+
+.btn-outline-primary {
+  color: #3b82f6;
+  background-color: transparent;
+  border-color: #3b82f6;
+  &amp;:hover {
+    color: #ffffff;
+    background-color: #3b82f6;
+  }
+}
+
+.text-ellipsis {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 767px) {
+  .m-t-sm-only { margin-top: 10px; }
+}</css>
+        <data_table>sp_instance_vlist</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list>table,filter,maximum_entries,display_field,color,size,glyph,sp_page</field_list>
+        <has_preview>true</has_preview>
+        <id>employee_widget</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>employee widget</name>
+        <option_schema>[{"name":"always_show","section":"Behavior","label":"Show even when empty","type":"boolean"},{"name":"panel_body_height","section":"Presentation","label":"List body height","type":"string"},{"name":"image_field","section":"Presentation","label":"Image field","type":"field_name"},{"name":"secondary_fields","section":"Data","label":"Secondary fields","type":"field_list"},{"name":"rounded_images","section":"Presentation","label":"Rounded images","type":"boolean"},{"displayValue":"Page","name":"list_page","section":"Data","label":"List page","type":"reference","value":"sp_page","ed":{"reference":"sp_page"}},{"name":"hide_footer","section":"Presentation","label":"Hide Footer","type":"boolean"},{"displayValue":"UI View","hint":"View to use when target page is a form","name":"view","section":"Behavior","label":"View","type":"reference","value":"sys_ui_view","ed":{"reference":"sys_ui_view"}},{"hint":"If checked, Simple List will not automatically updated based on changes to the filtered records","name":"disable_record_watcher","section":"Behavior","label":"Disable record watcher","type":"boolean"},{"name":"filter_acls","section":"Data","default_value":"false","label":"Enforce field-level Read ACLs on Filter query terms (may alter the query for unprivileged users)","type":"boolean"}]</option_schema>
+        <public>true</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    var tableName = 'x_1135308_on_boa_0_employee_onboarding';
+    
+    // Logica pentru ștergerea unei înregistrări
+    if (input && input.action === 'delete_record') {
+        var grDel = new GlideRecord(tableName);
+        if (grDel.get(input.target_id)) {
+            grDel.deleteRecord();
+        }
+    }
+
+    // Încărcarea standard a datelor
+    data.items = [];
+    var gr = new GlideRecord(tableName);
+    gr.orderByDesc('sys_created_on');
+    gr.setLimit(12); // Am mărit limita la 12 pentru grid-ul nou
+    gr.query();
+    
+    while (gr.next()) {
+        var record = {};
+        record.sys_id = gr.getUniqueValue();
+        
+        record.employee = gr.getDisplayValue('x_1135308_on_boa_0_employee_name') || gr.getDisplayValue('u_employee_name') || 'New Employee';
+        record.department = gr.getDisplayValue('x_1135308_on_boa_0_department') || gr.getDisplayValue('u_department') || 'Not Specified';
+        record.status = gr.getDisplayValue('x_1135308_on_boa_0_state') || gr.getDisplayValue('state') || 'Pending';
+        record.start_date = gr.getDisplayValue('x_1135308_on_boa_0_start_date') || gr.getDisplayValue('start_date') || '';
+        
+        data.items.push(record);
+    }
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 13:56:48</sys_created_on>
+        <sys_id>3d897ab893150350e611f457dd03d633</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>employee widget</sys_name>
+        <sys_package display_value="Employee Onboarding " source="x_1135308_on_boa_0">911b1bca93100310e611f457dd03d657</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding ">911b1bca93100310e611f457dd03d657</sys_scope>
+        <sys_update_name>sp_widget_3d897ab893150350e611f457dd03d633</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-08 12:07:52</sys_updated_on>
+        <template><![CDATA[<div class="panel panel-default onboarding-dashboard">
+  <!-- Header -->
+  <div class="panel-heading bg-white border-bottom p-md">
+    <div class="row font-action-container">
+      <div class="col-sm-6">
+        <h3 class="panel-title font-bold text-dark"><fa name="users" class="m-r-sm text-primary"></fa>Employee Onboarding</h3>
+        <small class="text-muted block m-t-xs">Track and manage new colleague integrations in real-time.</small>
+      </div>
+      <!-- Search Bar -->
+      <div class="col-sm-6 m-t-sm-only">
+        <div class="input-group">
+          <span class="input-group-addon bg-light"><fa name="search" class="text-muted"></fa></span>
+          <input type="text" class="form-control search-input" placeholder="Search by employee name..." ng-model="searchFilter">
+        </div>
+      </div>
+    </div>
+    
+    <!-- Filter Tabs -->
+    <div class="m-t-md">
+      <div class="btn-group btn-group-sm">
+        <button class="btn btn-default" ng-class="{'btn-primary active': currentFilter == ''}" ng-click="setFilter('')">All</button>
+        <button class="btn btn-default" ng-class="{'btn-primary active': currentFilter == 'Pending'}" ng-click="setFilter('Pending')">Pending</button>
+        <button class="btn btn-default" ng-class="{'btn-primary active': currentFilter == 'Active'}" ng-click="setFilter('Active')">Active</button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Body -->
+  <div class="panel-body bg-light-gray p-md">
+    <div class="row">
+      
+      <!-- Empty State -->
+      <div class="col-xs-12 text-center p-xl bg-white m-b border-all border-radius" ng-if="(data.items | filter:{employee: searchFilter} | filter:(currentFilter ? {status: currentFilter} : '')).length == 0">
+        <fa name="folder-open-o" size="3" class="text-muted m-b-sm"></fa>
+        <h4 class="text-muted font-normal">No onboarding requests match your criteria.</h4>
+      </div>
+      
+      <!-- Grid Layout -->
+      <div class="col-sm-6 col-md-4 animation-fade" ng-repeat="item in data.items | filter:{employee: searchFilter} | filter:(currentFilter ? {status: currentFilter} : '')">
+        <div class="onboarding-card m-b-lg">
+          <div class="card-status-bar" ng-class="{'status-pending': item.status == 'Pending', 'status-active': item.status == 'Active'}"></div>
+          
+          <div class="card-content p-md">
+            <!-- Delete Action -->
+            <button class="btn btn-link pull-right text-muted p-none delete-btn" ng-click="deleteRequest(item.sys_id)" title="Delete Request">
+              <fa name="trash-o"></fa>
+            </button>
+            
+            <h4 class="m-t-none text-dark font-bold card-title text-ellipsis" title="{{item.employee}}">{{item.employee}}</h4>
+            
+            <div class="card-meta m-t-sm">
+              <p class="m-b-xs text-muted"><fa name="building-o" class="fixed-width-icon m-r-xs"></fa><strong>Dept:</strong> {{item.department}}</p>
+              <p class="m-b-xs text-muted"><fa name="calendar" class="fixed-width-icon m-r-xs"></fa><strong>Start:</strong> {{item.start_date}}</p>
+              <p class="m-b-sm text-muted"><fa name="info-circle" class="fixed-width-icon m-r-xs"></fa><strong>Status:</strong> 
+                <span class="label" ng-class="{'label-warning': item.status == 'Pending', 'label-success': item.status == 'Active'}">{{item.status}}</span>
+              </p>
+            </div>
+            
+            <div class="m-t-md">
+              <a ng-href="?id=ticket&table=x_1135308_on_boa_0_employee_onboarding&sys_id={{item.sys_id}}" class="btn btn-outline-primary btn-block btn-sm font-bold">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>]]></template>
+    </sp_widget>
+</record_update>

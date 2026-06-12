@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>workspace-onboarding-operations-workspace-0</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 13:40:50</sys_created_on>
+        <sys_id>3ce2a1757bf803106d7a20e33019e621</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Onboarding Operations Workspace 0</sys_name>
+        <sys_package display_value="Employee Onboarding " source="x_1135308_on_boa_0">911b1bca93100310e611f457dd03d657</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding ">911b1bca93100310e611f457dd03d657</sys_scope>
+        <sys_update_name>sys_ui_view_3ce2a1757bf803106d7a20e33019e621</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 13:40:50</sys_updated_on>
+        <title>Workspace Onboarding Operations Workspace 0</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

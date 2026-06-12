@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Ribbon Config ID</description>
+        <name>ribbonConfigId</name>
+        <page display_value="Onboarding Operations Workspace">fce2a175e1f803106f623fb09758e62c</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 13:40:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>30e2a17591f80310a12970b49eb5f719</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonConfigId</sys_name>
+        <sys_package display_value="Employee Onboarding " source="x_1135308_on_boa_0">911b1bca93100310e611f457dd03d657</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding ">911b1bca93100310e611f457dd03d657</sys_scope>
+        <sys_update_name>sys_ux_page_property_30e2a17591f80310a12970b49eb5f719</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 13:40:50</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1135308_on_boa_0.fce2a175e1f803106f623fb09758e62c.root.ribbonConfigId</unique_name>
+        <value>38e2a17587f803101a8d8ac447bed319</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=30e2a17591f80310a12970b49eb5f719"/>
+</record_update>

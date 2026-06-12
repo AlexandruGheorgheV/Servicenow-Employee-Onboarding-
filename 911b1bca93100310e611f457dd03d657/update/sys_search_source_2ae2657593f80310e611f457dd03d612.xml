@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_source">
+    <sys_search_source action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1135308_on_boa_0_employee_onboarding">active=true<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        </condition>
+        <group/>
+        <name>Onboarding Operations Workspace - x_1135308_on_boa</name>
+        <roles/>
+        <source_table>x_1135308_on_boa_0_employee_onboarding</source_table>
+        <sys_class_name>sys_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 13:40:55</sys_created_on>
+        <sys_id>2ae2657593f80310e611f457dd03d612</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Onboarding Operations Workspace - x_1135308_on_boa</sys_name>
+        <sys_package display_value="Employee Onboarding " source="x_1135308_on_boa_0">911b1bca93100310e611f457dd03d657</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding ">911b1bca93100310e611f457dd03d657</sys_scope>
+        <sys_update_name>sys_search_source_2ae2657593f80310e611f457dd03d612</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 13:40:55</sys_updated_on>
+    </sys_search_source>
+</record_update>

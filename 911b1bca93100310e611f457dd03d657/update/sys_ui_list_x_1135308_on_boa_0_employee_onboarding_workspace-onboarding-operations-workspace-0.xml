@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1135308_on_boa_0_employee_onboarding" version="2" view="workspace-onboarding-operations-workspace-0">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_1135308_on_boa_0_employee_onboarding" element="NULL" name="x_1135308_on_boa_0_employee_onboarding" parent="NULL" relationship="NULL" sys_domain="global" view="3ce2a1757bf803106d7a20e33019e621">44f2297593f80310e611f457dd03d6f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 13:41:01</sys_created_on>
+            <sys_id>48f2297593f80310e611f457dd03d6f9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 13:41:01</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>priority</element>
+            <list_id display_value="x_1135308_on_boa_0_employee_onboarding" element="NULL" name="x_1135308_on_boa_0_employee_onboarding" parent="NULL" relationship="NULL" sys_domain="global" view="3ce2a1757bf803106d7a20e33019e621">44f2297593f80310e611f457dd03d6f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 13:41:01</sys_created_on>
+            <sys_id>c8f2297593f80310e611f457dd03d6fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 13:41:01</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>state</element>
+            <list_id display_value="x_1135308_on_boa_0_employee_onboarding" element="NULL" name="x_1135308_on_boa_0_employee_onboarding" parent="NULL" relationship="NULL" sys_domain="global" view="3ce2a1757bf803106d7a20e33019e621">44f2297593f80310e611f457dd03d6f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 13:41:01</sys_created_on>
+            <sys_id>40f2297593f80310e611f457dd03d6fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 13:41:01</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>assigned_to</element>
+            <list_id display_value="x_1135308_on_boa_0_employee_onboarding" element="NULL" name="x_1135308_on_boa_0_employee_onboarding" parent="NULL" relationship="NULL" sys_domain="global" view="3ce2a1757bf803106d7a20e33019e621">44f2297593f80310e611f457dd03d6f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 13:41:01</sys_created_on>
+            <sys_id>8cf2697593f80310e611f457dd03d607</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 13:41:01</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>short_description</element>
+            <list_id display_value="x_1135308_on_boa_0_employee_onboarding" element="NULL" name="x_1135308_on_boa_0_employee_onboarding" parent="NULL" relationship="NULL" sys_domain="global" view="3ce2a1757bf803106d7a20e33019e621">44f2297593f80310e611f457dd03d6f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 13:41:01</sys_created_on>
+            <sys_id>04f2697593f80310e611f457dd03d608</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 13:41:01</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_class_name</element>
+            <list_id display_value="x_1135308_on_boa_0_employee_onboarding" element="NULL" name="x_1135308_on_boa_0_employee_onboarding" parent="NULL" relationship="NULL" sys_domain="global" view="3ce2a1757bf803106d7a20e33019e621">44f2297593f80310e611f457dd03d6f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 13:41:01</sys_created_on>
+            <sys_id>88f2697593f80310e611f457dd03d608</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 13:41:01</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1135308_on_boa_0_employee_onboarding</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 13:41:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>44f2297593f80310e611f457dd03d6f6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1135308_on_boa_0_employee_onboarding</sys_name>
+            <sys_package display_value="Employee Onboarding " source="x_1135308_on_boa_0">911b1bca93100310e611f457dd03d657</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee Onboarding ">911b1bca93100310e611f457dd03d657</sys_scope>
+            <sys_update_name>sys_ui_list_x_1135308_on_boa_0_employee_onboarding_workspace-onboarding-operations-workspace-0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 13:41:01</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Onboarding Operations Workspace 0" name="workspace-onboarding-operations-workspace-0">3ce2a1757bf803106d7a20e33019e621</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

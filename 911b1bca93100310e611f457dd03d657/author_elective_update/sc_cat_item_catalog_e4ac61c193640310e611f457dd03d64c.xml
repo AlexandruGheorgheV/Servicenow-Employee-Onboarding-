@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="DELETE">
+        <sc_cat_item display_value="Request New Employee Onboarding">57bd958593e00310e611f457dd03d6e7</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-27 20:12:14</sys_created_on>
+        <sys_id>e4ac61c193640310e611f457dd03d64c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Request New Employee Onboarding</sys_name>
+        <sys_package display_value="Employee Onboarding " source="x_1135308_on_boa_0">911b1bca93100310e611f457dd03d657</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding ">911b1bca93100310e611f457dd03d657</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_e4ac61c193640310e611f457dd03d64c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-27 20:12:14</sys_updated_on>
+    </sc_cat_item_catalog>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Onboarding ">911b1bca93100310e611f457dd03d657</application>
+        <file_path/>
+        <instance_id>607650a493dc4fd4401cddd548373c32</instance_id>
+        <instance_name>dev380993</instance_name>
+        <name>sc_cat_item_catalog_e4ac61c193640310e611f457dd03d64c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog"><sc_cat_item_catalog action="INSERT_OR_UPDATE"><sc_cat_item display_value="Request New Employee Onboarding">57bd958593e00310e611f457dd03d6e7</sc_cat_item><sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog><sys_class_name>sc_cat_item_catalog</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-27 20:12:14</sys_created_on><sys_id>e4ac61c193640310e611f457dd03d64c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Service Catalog.Request New Employee Onboarding</sys_name><sys_package display_value="Employee Onboarding " source="x_1135308_on_boa_0">911b1bca93100310e611f457dd03d657</sys_package><sys_policy/><sys_scope display_value="Employee Onboarding ">911b1bca93100310e611f457dd03d657</sys_scope><sys_update_name>sc_cat_item_catalog_e4ac61c193640310e611f457dd03d64c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-27 20:12:14</sys_updated_on></sc_cat_item_catalog></record_update>]]></payload>
+        <payload_hash>1729443035</payload_hash>
+        <record_name>Service Catalog.Request New Employee Onboarding</record_name>
+        <reverted_from/>
+        <source>e91b1bca93100310e611f457dd03d65f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-27 20:12:14</sys_created_on>
+        <sys_id>2cac61c193640310e611f457dd03d651</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19dd0922e5a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-27 20:12:14</sys_updated_on>
+        <type>Catalog Items Catalog</type>
+        <update_guid>e4ac61c1bd640310a24cc49d90e2ac50</update_guid>
+        <update_guid_history>e4ac61c1bd640310a24cc49d90e2ac50:1729443035</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Service Catalog.Request New Employee Onboarding">776fe50993640310e611f457dd03d629</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-27 20:24:28</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_catalog">sc_cat_item_catalog</sys_db_object>
+        <sys_id>34c45dcd63be40e8a29259881919ad24</sys_id>
+        <sys_metadata>e4ac61c193640310e611f457dd03d64c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Request New Employee Onboarding</sys_name>
+        <sys_package display_value="Employee Onboarding " source="x_1135308_on_boa_0">911b1bca93100310e611f457dd03d657</sys_package>
+        <sys_parent display_value="Request New Employee Onboarding">57bd958593e00310e611f457dd03d6e7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding ">911b1bca93100310e611f457dd03d657</sys_scope>
+        <sys_scope_delete display_value="">a3a3192279c1431e87336c2916265164</sys_scope_delete>
+        <sys_update_name>sc_cat_item_catalog_e4ac61c193640310e611f457dd03d64c</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_catalog_e4ac61c193640310e611f457dd03d64c">2cac61c193640310e611f457dd03d651</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-27 20:24:28</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
